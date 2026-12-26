@@ -1,10 +1,8 @@
 # Hi, I'm Adilet Bolotbekov 👋
 
-Computer Science student based in Silicon Valley, California,
-with a background in frontend development and an interest in
-full-stack software engineering and AI-powered applications.
+Computer Science student based in Silicon Valley, California, with a background in frontend development and an interest in full-stack software engineering and AI-powered applications.
 
-I'm currently seeking Summer 2027 Software Engineering internships.
+I'm currently seeking **Summer 2027 Software Engineering internships.**
 
 ## About Me
 
@@ -19,7 +17,7 @@ I'm currently seeking Summer 2027 Software Engineering internships.
 **Programming Languages**
 
 JavaScript · TypeScript · Python · Java
-si
+
 **Frontend Development**
 
 React · HTML5 · CSS3 · Tailwind CSS · Redux
